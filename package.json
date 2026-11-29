@@ -1,0 +1,21 @@
+{
+  "name": "algeria-wilayas",
+  "version": "1.0.0",
+  "description": "All 69 Algerian wilayas (2026 reform) in French, Arabic and English, with fast accent-insensitive search. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    "./data/wilayas.json": "./data/wilayas.json"
+  },
+  "files": ["index.js", "index.d.ts", "data"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["algeria", "algerie", "wilaya", "wilayas", "dz", "provinces", "arabic", "dataset"],
+  "author": "Siradj Belmili (https://siradjbelmili.github.io)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/siradjbelmili/algeria-wilayas.git" }
+}
